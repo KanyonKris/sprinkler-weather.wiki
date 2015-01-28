@@ -12,5 +12,4 @@ wiring
 - connect relay board to sprinkler valves, power (24VAC)
 
 Tips
-- LEDs on some relay boards (SainSmart) degrade and prevent relay from activating. Fix is to either replace the LED or solder a wire jumper over it.
-- 
+- LEDs on some relay boards (SainSmart) degrade and prevent relay from activating (Fix is to either replace the LED or solder a wire jumper over it)
