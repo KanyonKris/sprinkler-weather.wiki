@@ -4,9 +4,12 @@ The relay_board plugin allows you to use one or more relay boards instead of the
 - Inexpensive relay boards reduce the cost of building your sprinkler controller
 
 ## Installation
+The easiest way to install the relay_board plugin is the Plugin Manager in versions of OSPi newer than 2.2.28. Connect to OSPi with your web browser then select the **Plugin** menu and select **Manage Plugins**, then select the **Brows More Plugins** button. Find relay_board in the list and check the box on the right and select the **Install** button.
+
+To install the plugin manually, download it from the [OSPi Plugin Repository](https://github.com/Dan-in-CA/ospi_plugins) and copy the `relay_board.py` and manifest files into the OSPi/plugins directory, then copy the `relay_board.html` file to the OSPi/templates directory. 
 
 ## Plugin Settings
-Use your web browser to connect to OpenSprinkler running on your Raspberry Pi. After logging in, select the **Plugins** menu then select **Relay Board**.
+Use your web browser to connect to OSPi running on your Raspberry Pi. After logging in, select the **Plugins** menu then select **Relay Board**.
 
 **Relay channels:** From the drop-down list select the total number of relay channels you have connected. Often this is just one relay board but you can use as many boards as you want up to 12 total channels. 
 
@@ -42,7 +45,7 @@ Boards with SSRs can be used but they are more expensive. SSRs use only electron
 ## Wiring
 - connect relay board(s) to RasPi
 - connect relay board to sprinkler valves, power (24VAC)
-![](https://dl.dropboxusercontent.com/u/9526908/relay_board/RelayWiringDiagram.png)
+![Relay Board Wiring Diagram](https://dl.dropboxusercontent.com/u/9526908/relay_board/RelayWiringDiagram.png)
 
 ## Tips
 - If the Pi is connected to a relay board and the relay_board plugin is disabled, the software restarted, and a station is set to on, three relays will be turned on and stay on.
