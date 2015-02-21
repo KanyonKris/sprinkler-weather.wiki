@@ -1,10 +1,21 @@
 ## About relay_board
-The relay_board plugin allows you to use one or more relay boards instead of the OpenSprinkler board to control sprinkler valves. Some features:
+The relay_board plugin allows you to use one or more relay boards instead of the [OpenSprinkler board](https://opensprinkler.com/product/opensprinkler-pi/) to control sprinkler valves. Some features:
 - Control up to 12 stations
 - Inexpensive relay boards reduce the cost of building your sprinkler controller
 
+## Installation
+
+## Plugin Settings
+Use your web browser to connect to OpenSprinkler running on your Raspberry Pi. After logging in, select the **Plugins** menu then select **Relay Board**.
+
+**Relay channels:** From the drop-down list select the total number of relay channels you have connected. Often this is just one relay board but you can use as many boards as you want up to 12 total channels. 
+
+**Active:** Select **Low** if your relays are activated (switched on) by taking the input low (0 Volts). Select **High** if the Raspberry Pi should change it's output (input of the relay board) from low to high (3.3 Volts).
+
+**IMPORTANT:** If **Active** is changed, **Relay channels** will be set to 1 to prevent all the relays being switched on, and possibly damaging the power supply. After verifying that the first relay is off, return to this page and set Relay channels to the correct number.
+
 ## Relay Boards
-Many relay boards are capable of being driven by a Raspberry Pi to turn sprinkler valves on.
+Many relay boards are capable of being driven by a Raspberry Pi to turn sprinkler valves on. They are commonly available with 1, 2, 4, 8 and 16 channels.
 
 ### Mechanical Relay Boards
 Boards with mechanical relays are the least expensive option and work fine. Mechanical relays contain a switch that is pulled closed by an electromagnetic coil - the switch turns the sprinkler valve on or off, and the electromagnetic coil is activated by the Raspberry Pi.
