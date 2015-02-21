@@ -37,14 +37,20 @@ Boards with mechanical relays are the least expensive option and work fine. Mech
   
 **Examples:**
 
-**[Keyes funduino relay board](http://www.dx.com/p/arduino-compatible-4-channel-relay-shield-module-144762)** - This 4 channel relay board meets all the requirements above. I particularly like how the indicator LEDs are powered by external power (Vcc) and not the Raspberry Pi output signal like some boards. There is also an [8 channel version](http://www.dx.com/p/keyes-8-channel-relay-expansion-module-w-optocoupler-isolation-red-blue-209453). [Schematic](http://electronicapagina.com/)
+**[Keyes funduino relay board](http://www.dx.com/p/arduino-compatible-4-channel-relay-shield-module-144762)** - This 4 channel relay board meets all the requirements above. It is active high, meaning a relay is switched on when the Raspberry Pi output changes from 0 Volts to 3.3 Volts. I particularly like how the indicator LEDs are powered by external power (Vcc) and not the Raspberry Pi output signal like some boards. There is also an [8 channel version](http://www.dx.com/p/keyes-8-channel-relay-expansion-module-w-optocoupler-isolation-red-blue-209453). [Schematic](http://electronicapagina.com/)
+
+**[SainSmart relay board](http://www.sainsmart.com/arduino/arduino-components/relays/4-channel-5v-relay-module-for-pic-arm-avr-dsp-arduino-msp430-ttl-logic.html)** - This 4 channel relay board meets most of the requirements above. It is active low, meaning a relay is switched on when the Raspberry Pi output changes from 3.3 Volts to 0 Volts. The indicator LEDs are powered by the Raspberry Pi output signal, which isn't ideal but it works. There is also an [8 channel version](http://www.sainsmart.com/arduino/arduino-components/relays/8-channel-dc-5v-relay-module-for-arduino-pic-arm-dsp-avr-msp430-ttl-logic.html). [Schematic](http://1.bp.blogspot.com/-IEFq8WDTNsU/UOrJ_zfS5bI/AAAAAAAAAlY/TlDCtwJq2yQ/s1600/sainrelay.PNG)
 
 ## Solid State Relay (SSR) Boards
 Boards with SSRs can be used but they are more expensive. SSRs use only electronic components (like transistors) to switch the load so they have no mechanical switch which may wear out. SSRs are a good choice when switching frequently, like many times a day or hour. Mechanical relays will handle years of typical sprinkler switching, but if you'd like higher reliability, go with SSR boards. I haven't tried any SSR boards so have no examples.
 
 ## Wiring
-- connect relay board(s) to RasPi
-- connect relay board to sprinkler valves, power (24VAC)
+There are two phases of wiring:
+- Connect the relay board(s) to the Raspberry Pi
+- Connect the relay board(s) to the sprinkler valves and power (usually 24 Volts AC)
+
+The diagram below show how to connect two relay boards (first an 8 channel board, then a 4 channel board) to the Raspberry Pi to control up to 12 sprinkler valves.
+
 ![Relay Board Wiring Diagram](https://dl.dropboxusercontent.com/u/9526908/relay_board/RelayWiringDiagram.png)
 
 ## Tips
